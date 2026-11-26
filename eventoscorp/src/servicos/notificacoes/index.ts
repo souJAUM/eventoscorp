@@ -1,0 +1,1 @@
+import {T} from '../../contratos/topicos.ts';export function notificacoes(bus){const caixa=[];for(const t of [T.confirmada,T.espera,T.recusada,T.cancelada])bus.assinar(t,i=>caixa.push({email:i.participante.email,status:i.status}));return caixa}

@@ -1,0 +1,1 @@
+{"name":"eventoscorp","version":"1.0.0","type":"module","scripts":{"dev":"node --experimental-strip-types src/main-monolito.ts","test":"node --experimental-strip-types --test tests/*.test.ts"},"engines":{"node":">=22.6"}}

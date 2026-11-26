@@ -1,0 +1,1 @@
+export const T={publicado:'eventos.evento-publicado.v1',capacidade:'eventos.capacidade-alterada.v1',confirmada:'inscricoes.inscricao-confirmada.v1',espera:'inscricoes.inscricao-em-espera.v1',recusada:'inscricoes.inscricao-recusada.v1',cancelada:'inscricoes.inscricao-cancelada.v1',presenca:'checkin.checkin-realizado.v1'};
